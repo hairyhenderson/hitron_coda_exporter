@@ -2,7 +2,7 @@ module github.com/hairyhenderson/hitron_coda_exporter
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
