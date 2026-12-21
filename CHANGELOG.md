@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.4](https://github.com/hairyhenderson/hitron_coda_exporter/compare/v0.1.3...v0.1.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* **gomod:** update module github.com/hairyhenderson/hitron_coda to v0.2.6 ([#298](https://github.com/hairyhenderson/hitron_coda_exporter/issues/298)) ([6a7fe2a](https://github.com/hairyhenderson/hitron_coda_exporter/commit/6a7fe2a1033b86160bb77729ece8e7312a3d9a3e))
+* **gomod:** update module github.com/hairyhenderson/hitron_coda to v0.2.7 ([#314](https://github.com/hairyhenderson/hitron_coda_exporter/issues/314)) ([244e629](https://github.com/hairyhenderson/hitron_coda_exporter/commit/244e629a4c2aab42d7e6f89a995a3bbde759ff21))
+
+
+### Dependencies
+
+* build with Go 1.27.4 via a toolchain directive ([#291](https://github.com/hairyhenderson/hitron_coda_exporter/issues/291)) ([b6cfd85](https://github.com/hairyhenderson/hitron_coda_exporter/commit/b6cfd85e2a7b35cbfdc9c06252c4d5497fe6f989))
+
 ## [0.1.3](https://github.com/hairyhenderson/hitron_coda_exporter/compare/v0.1.2...v0.1.3) (2026-10-21)
 
 
